@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//w/code/Web/XUI/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
